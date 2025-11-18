@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+
+<body>
+    <header>
+        <h1>Bem vindo a BlitCar!</h1>
+        <h2>Faça login e entre na sua conta!</h2>
+    </header>
+    <section>
+        <form action="cod.php" method="get">
+            <label for="nome">Nome: </label><br><br>
+            <input class="main" type="text" name="nome" id="idnome" placeholder="Digite seu nome"><br><br>
+            <label for="sobrenome">Sobrenome: </label><br><br>
+            <input class="main" type="text" name="sobrenome" id="idsobrenome" placeholder="Digite seu sobrenome"><br><br>
+
+            <label for="cnh" name="cnh">Possui CNH?</label><br><br>
+            <input id="opcao1" name="valor_S" value="valor_S" type="radio">
+            <label id="opcao1" for="opcao1">Sim</label><br>
+            <input id="opcao2" name="valor_N" value="valor_N" type="radio">
+            <label id="opcao2" for="opcao2">Não</label><br><br>
+
+            <label for="nasc">Qual a data de seu nascimento?</label><br><br>
+            <input type="date" id="iddata" name="data"><br><br>
+
+            <label for="sexo">Qual seu sexo?</label><br><br>
+            <select name="sexo" id="idsexo">
+                <option value="M">Masculino</option>
+                <option value="F">Feminino</option>
+            </select><br><br>
+
+            <label for="raca">Como se altodeclara?</label><br><br>
+            <select name="raca" id="idraca">
+                <option value="preto">Negro</option>
+                <option value="pardo">Pardo</option>
+                <option value="branco">Branco</option>
+                <option value="Nulo">Prefiro não declarar</option>
+            </select><br><br>
+
+            <label for="extra">Por que dejesa acessar o site?</label><br><br>
+            <textarea name="extra" id="idextra" placeholder="Exemplo: Desejo trabalhar com aplicativo..."></textarea>
+            <br><br>
+
+            <input class="button" type="submit" value="Acessar">
+
+        </form>
+    </section>
+</body>
+
+</html>
